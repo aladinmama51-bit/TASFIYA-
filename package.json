@@ -1,20 +1,20 @@
 {
-  "name": "shahadat-chat-bot",
+  "name": "ARK-chat-bot",
   "version": "2.0.0",
-  "description": "Made By SHAHADAT SAHU",
+  "description": "Made By Daniel Park",
   "main": "Main.js",
   "engines": {
     "node": "22.x",
     "npm": ">=10.0.0 <13.0.0"
   },
   "scripts": {
-    "start": "node Sahu.js",
+    "start": "node ark.js",
     "login": "node login",
     "test": "node --trace-warnings --use_strict --async-stack-traces mirai"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/shahadat-sahu/SHAHADAT-CHAT-BOT.git"
+    "url": "https://github.com/Daniel park/ARK-CHAT-BOT.git"
   },
   "keywords": [
     "bot",
@@ -24,15 +24,15 @@
     "javascript",
     "shadat",
     "ullash",
-    "shahadat sahu",
-    "shahadat chat bot"
+    "Daniel Park",
+    "ark chat bot"
   ],
-  "author": "SHAHADAT SAHU",
+  "author": "ark",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/shahadat-sahu/SHAHADAT-CHAT-BOT/issues"
+    "url": "https://github.com/Daniel park/ARK-CHAT-BOT/issues"
   },
-  "homepage": "https://github.com/shahadat-sahu/SHAHADAT-CHAT-BOT/issues",
+  "homepage": "https://github.com/Daniel park/ARK-CHAT-BOT/issues",
   "dependencies": {
     "@distube/ytdl-core": "^4.13.2",
     "@miraipr0ject/assets": "^1.0.9",
