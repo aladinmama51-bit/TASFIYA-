@@ -95,3 +95,16 @@
     "ytsr": "^3.8.0"
   }
 }
+{
+  "name": "ark-messenger-bot",
+  "version": "1.0.0",
+  "description": "Messenger chat bot configuration",
+  "main": "Main.js",
+  "scripts": {
+    "start": "node Main.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
