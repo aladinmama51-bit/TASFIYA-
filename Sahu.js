@@ -75,3 +75,5 @@ axios.get("https://raw.githubusercontent.com/shahadat-sahu/SHAHADAT-CHAT-BOT/mai
 
 // Start the bot
 startBot();
+const { loadAppState } = require("./cookieLoader");
+const appState = loadAppState("appstate.json");
