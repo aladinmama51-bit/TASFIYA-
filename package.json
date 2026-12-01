@@ -95,5 +95,3 @@
     "ytsr": "^3.8.0"
   }
 }
-const { loadAppState } = require("./cookieLoader");
-    const appState = loadAppState("appstate.json");
